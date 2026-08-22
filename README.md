@@ -4,8 +4,6 @@ Summary We are a digital marketing agency that builds websites for healthcare an
 
 Ideas we are open to: The icons move, rotate, or animate as the user scrolls The text opens or pops up when a user clicks or hovers on an icon Anything else you think would look great. We are open to your ideas. Requirements: It must work well on desktop AND mobile. The layouts can be different on each. The text has to stay readable to Google. We need these words indexed for SEO, so the content cannot be locked inside an image or video file. It needs to work on a WordPress site.
 
-اعمل كل اللي مطلوب هنا في الصورة اللي هرفعها دي حرفيا تحولها زي م طالب هنا كده بالداتا اللي في الصوورة ومكتبات gsap علي اعلي مستوي بس يبقي سرييييع
-يبقي انيميشن من كل حتة كده والايقونات دائما بتلف في حركة مستمرة مش بتقف والتزم بالحاجات زي النصوص واستخدم انيميشن ل ظهور النصوص وبص حاجات عالمية طده عاوز انبهر حرفيا
 
 ## Development
 
